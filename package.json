@@ -27,7 +27,7 @@
     "test:int": "cross-env NODE_OPTIONS=--no-deprecation vitest run --config ./vitest.config.mts"
   },
   "dependencies": {
-    "@opennextjs/cloudflare": "^1.20.2",
+    "@opennextjs/cloudflare": "^1.20.20",
     "@payloadcms/db-d1-sqlite": "3.94.2",
     "@payloadcms/live-preview-react": "3.94.2",
     "@payloadcms/next": "3.94.2",
@@ -45,16 +45,16 @@
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.2.0",
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "@testing-library/react": "16.3.3",
     "@types/node": "26.6.11",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.3.0",
+    "@vitejs/plugin-react": "6.3.1",
     "eslint": "^10.0.0",
     "eslint-config-next": "16.4.6",
     "jsdom": "31.0.1",
-    "prettier": "^3.4.2",
+    "prettier": "^3.10.2",
     "tsx": "4.23.15",
     "typescript": "7.0.2",
     "vite-tsconfig-paths": "6.1.1",
